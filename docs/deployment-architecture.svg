@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+  <defs>
+    <style>
+      .bg { fill: #f6f8fb; }
+      .title { font: 700 34px "Microsoft JhengHei", "Noto Sans TC", Arial, sans-serif; fill: #172033; }
+      .subtitle { font: 500 18px "Microsoft JhengHei", "Noto Sans TC", Arial, sans-serif; fill: #5d6678; }
+      .section-title { font: 700 23px "Microsoft JhengHei", "Noto Sans TC", Arial, sans-serif; fill: #172033; }
+      .label { font: 600 18px "Microsoft JhengHei", "Noto Sans TC", Arial, sans-serif; fill: #172033; }
+      .small { font: 500 15px "Microsoft JhengHei", "Noto Sans TC", Arial, sans-serif; fill: #5d6678; }
+      .tiny { font: 500 13px "Microsoft JhengHei", "Noto Sans TC", Arial, sans-serif; fill: #5d6678; }
+      .box { fill: #ffffff; stroke: #d7deea; stroke-width: 2; rx: 8; }
+      .box-blue { fill: #eef5ff; stroke: #76a8f9; stroke-width: 2; rx: 8; }
+      .box-green { fill: #eefaf2; stroke: #75bf89; stroke-width: 2; rx: 8; }
+      .box-yellow { fill: #fff8e8; stroke: #e0b14d; stroke-width: 2; rx: 8; }
+      .box-red { fill: #fff0f0; stroke: #e47d7d; stroke-width: 2; rx: 8; }
+      .zone { fill: #ffffff; stroke: #cad4e4; stroke-width: 2; rx: 12; }
+      .zone-blue { fill: #f0f6ff; stroke: #9ebff5; stroke-width: 2; rx: 12; }
+      .zone-green { fill: #f0faf3; stroke: #9fcca9; stroke-width: 2; rx: 12; }
+      .line { stroke: #2f6fed; stroke-width: 3; fill: none; }
+      .line-dark { stroke: #394150; stroke-width: 3; fill: none; }
+      .line-backup { stroke: #16a05d; stroke-width: 3; fill: none; stroke-dasharray: 10 8; }
+      .line-warn { stroke: #d18400; stroke-width: 3; fill: none; stroke-dasharray: 10 8; }
+      .divider { stroke: #d9e0eb; stroke-width: 2; stroke-dasharray: 8 8; }
+      .icon-stroke { stroke: #172033; stroke-width: 5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-fill { fill: #172033; }
+      .note { fill: #ffffff; stroke: #d7deea; stroke-width: 2; rx: 8; }
+    </style>
+    <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#2f6fed" />
+    </marker>
+    <marker id="arrow-dark" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#394150" />
+    </marker>
+    <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#16a05d" />
+    </marker>
+    <marker id="arrow-warn" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#d18400" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="980"/>
+
+  <text class="title" x="58" y="62">線上簽核系統建議部署架構</text>
+  <text class="subtitle" x="58" y="96">外地使用者透過 VPN 或 HTTPS 安全連線；內部服務分層部署，資料庫不直接暴露到外網。</text>
+
+  <rect class="zone-blue" x="46" y="130" width="1508" height="230"/>
+  <text class="section-title" x="74" y="174">外地使用者</text>
+  <text class="small" x="74" y="202">竹東、台中、台南或其他據點，使用瀏覽器進入系統</text>
+
+  <rect class="zone-green" x="46" y="415" width="1508" height="395"/>
+  <text class="section-title" x="74" y="459">新竹公司內部網路</text>
+  <text class="small" x="74" y="487">內部使用者、路由器、防火牆、系統主機與備份主機</text>
+
+  <line class="divider" x1="46" y1="385" x2="1554" y2="385"/>
+  <text class="small" x="72" y="395">公司外部網路</text>
+  <text class="small" x="72" y="417">公司內部網路</text>
+
+  <g transform="translate(112,220)">
+    <rect class="box" x="0" y="0" width="170" height="88"/>
+    <path class="icon-stroke" d="M52 18h66v42H52z M42 70h86 M74 60l-9 10 M96 60l9 10"/>
+    <text class="label" x="85" y="122" text-anchor="middle">竹東使用者</text>
+  </g>
+
+  <g transform="translate(428,220)">
+    <rect class="box" x="0" y="0" width="170" height="88"/>
+    <path class="icon-stroke" d="M52 18h66v42H52z M42 70h86 M74 60l-9 10 M96 60l9 10"/>
+    <text class="label" x="85" y="122" text-anchor="middle">台中使用者</text>
+  </g>
+
+  <g transform="translate(744,220)">
+    <rect class="box" x="0" y="0" width="170" height="88"/>
+    <path class="icon-stroke" d="M52 18h66v42H52z M42 70h86 M74 60l-9 10 M96 60l9 10"/>
+    <text class="label" x="85" y="122" text-anchor="middle">台南使用者</text>
+  </g>
+
+  <rect class="box-blue" x="1045" y="191" width="330" height="125"/>
+  <text class="label" x="1210" y="230" text-anchor="middle">安全連線入口</text>
+  <text class="small" x="1210" y="260" text-anchor="middle">VPN 或 HTTPS 443</text>
+  <text class="tiny" x="1210" y="286" text-anchor="middle">建議啟用憑證、強密碼、2FA</text>
+
+  <path class="line" d="M282 255 H1045" marker-end="url(#arrow-blue)"/>
+  <path class="line" d="M598 255 H1045" marker-end="url(#arrow-blue)"/>
+  <path class="line" d="M914 255 H1045" marker-end="url(#arrow-blue)"/>
+  <text class="small" x="640" y="236" text-anchor="middle">遠端登入簽核系統</text>
+
+  <g transform="translate(104,545)">
+    <rect class="box" x="0" y="0" width="165" height="78"/>
+    <path class="icon-stroke" d="M48 16h68v40H48z M39 66h86 M72 56l-8 10 M92 56l8 10"/>
+    <text class="label" x="82" y="112" text-anchor="middle">內部使用者 1</text>
+  </g>
+
+  <g transform="translate(104,688)">
+    <rect class="box" x="0" y="0" width="165" height="78"/>
+    <path class="icon-stroke" d="M48 16h68v40H48z M39 66h86 M72 56l-8 10 M92 56l8 10"/>
+    <text class="label" x="82" y="112" text-anchor="middle">內部使用者 2</text>
+  </g>
+
+  <rect class="box-yellow" x="402" y="520" width="260" height="136"/>
+  <text class="label" x="532" y="558" text-anchor="middle">Router / Firewall</text>
+  <text class="small" x="532" y="590" text-anchor="middle">ASUS RT-AX3000</text>
+  <text class="tiny" x="532" y="616" text-anchor="middle">只開放 VPN / HTTPS</text>
+  <g transform="translate(452,632)">
+    <rect class="icon-fill" x="0" y="0" width="160" height="30" rx="4"/>
+    <rect fill="#fff" x="18" y="8" width="20" height="13" rx="2"/>
+    <rect fill="#fff" x="50" y="8" width="20" height="13" rx="2"/>
+    <rect fill="#fff" x="82" y="8" width="20" height="13" rx="2"/>
+    <rect fill="#fff" x="114" y="8" width="20" height="13" rx="2"/>
+  </g>
+
+  <rect class="box-blue" x="770" y="505" width="320" height="190"/>
+  <text class="label" x="930" y="545" text-anchor="middle">應用伺服器</text>
+  <text class="small" x="930" y="577" text-anchor="middle">線上簽核系統主機</text>
+  <rect class="box" x="810" y="604" width="110" height="54"/>
+  <text class="small" x="865" y="638" text-anchor="middle">Web UI</text>
+  <rect class="box" x="942" y="604" width="110" height="54"/>
+  <text class="small" x="997" y="638" text-anchor="middle">API</text>
+  <text class="tiny" x="930" y="674" text-anchor="middle">可由 Laravel / Vue / Nginx 或 IIS 組成</text>
+
+  <rect class="box-green" x="1182" y="505" width="260" height="190"/>
+  <text class="label" x="1312" y="545" text-anchor="middle">資料庫服務</text>
+  <text class="small" x="1312" y="577" text-anchor="middle">MySQL / SQL Server</text>
+  <g transform="translate(1257,604)">
+    <ellipse class="icon-stroke" cx="55" cy="15" rx="55" ry="15"/>
+    <path class="icon-stroke" d="M0 15v58c0 8 25 15 55 15s55-7 55-15V15"/>
+    <path class="icon-stroke" d="M0 44c0 8 25 15 55 15s55-7 55-15"/>
+  </g>
+  <text class="tiny" x="1312" y="674" text-anchor="middle">不開放外網連線</text>
+
+  <rect class="box-green" x="770" y="740" width="320" height="115"/>
+  <text class="label" x="930" y="780" text-anchor="middle">備份排程</text>
+  <text class="small" x="930" y="812" text-anchor="middle">每日自動備份資料庫與附件</text>
+  <text class="tiny" x="930" y="837" text-anchor="middle">保留日 / 週 / 月版本</text>
+
+  <rect class="box" x="1182" y="740" width="260" height="115"/>
+  <text class="label" x="1312" y="780" text-anchor="middle">公司伺服器 / NAS</text>
+  <text class="small" x="1312" y="812" text-anchor="middle">備份儲存與還原測試</text>
+  <text class="tiny" x="1312" y="837" text-anchor="middle">可再同步一份到異地或雲端</text>
+
+  <path class="line-dark" d="M269 584 H402" marker-end="url(#arrow-dark)"/>
+  <path class="line-dark" d="M269 727 H336 V615 H402" marker-end="url(#arrow-dark)"/>
+  <text class="small" x="330" y="566" text-anchor="middle">內部瀏覽器連線</text>
+
+  <path class="line" d="M1210 316 V386 H532 V520" marker-end="url(#arrow-blue)"/>
+  <text class="small" x="870" y="374" text-anchor="middle">外地使用者安全通道</text>
+
+  <path class="line" d="M662 588 H770" marker-end="url(#arrow-blue)"/>
+  <text class="small" x="716" y="570" text-anchor="middle">HTTPS</text>
+
+  <path class="line-dark" d="M1090 600 H1182" marker-end="url(#arrow-dark)"/>
+  <text class="small" x="1136" y="582" text-anchor="middle">內部 DB 連線</text>
+
+  <path class="line-backup" d="M930 695 V740" marker-end="url(#arrow-green)"/>
+  <path class="line-backup" d="M1090 797 H1182" marker-end="url(#arrow-green)"/>
+  <path class="line-backup" d="M1312 695 V740" marker-end="url(#arrow-green)"/>
+  <text class="small" x="1136" y="779" text-anchor="middle">備份檔傳送</text>
+
+  <path class="line-warn" d="M1375 860 C1415 905 1465 905 1505 860" marker-end="url(#arrow-warn)"/>
+  <text class="tiny" x="1440" y="918" text-anchor="middle">選配：異地備份 / 雲端備份</text>
+
+  <rect class="note" x="78" y="845" width="620" height="78"/>
+  <text class="label" x="104" y="878">部署重點</text>
+  <text class="small" x="104" y="907">外網只開 VPN 或 HTTPS；資料庫與管理介面只允許內部網路存取。</text>
+
+  <rect class="note" x="770" y="875" width="672" height="58"/>
+  <text class="small" x="798" y="909">正式上線建議：固定 IP 或 DDNS、HTTPS 憑證、帳號權限控管、備份還原演練。</text>
+</svg>

@@ -1,0 +1,29 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: leave-approval-mysql
+    environment:
+      MYSQL_DATABASE: leave_approval
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_USER: leave_user
+      MYSQL_PASSWORD: leave_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - leave_approval_mysql:/var/lib/mysql
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+
+  phpmyadmin:
+    image: phpmyadmin:5
+    container_name: leave-approval-phpmyadmin
+    environment:
+      PMA_HOST: mysql
+      PMA_USER: root
+      PMA_PASSWORD: root
+    ports:
+      - "8080:80"
+    depends_on:
+      - mysql
+
+volumes:
+  leave_approval_mysql:
